@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local data
+dumps/
+downloads/
+logs/
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+.idea/
